@@ -1,0 +1,11 @@
+[package]
+name = "locoma-mcp"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "locoma-mcp"
+path = "src/main.rs"
+
+[dependencies]
+locoma-core = { path = "../core" }
